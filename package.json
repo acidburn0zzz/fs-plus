@@ -31,7 +31,7 @@
     "rollup": "^2.18.2",
     "rollup-plugin-atomic": "^1.2.0",
     "@babel/cli": "7.10.3",
-    "@babel/core": "7.10.3",
+    "@babel/core": "7.29.6",
     "babel-preset-atomic": "^1.0.7",
     "shx": "^0.3.2",
     "cross-env": "^7.0.2"
